@@ -4262,3 +4262,114 @@ h1, h2, h3, h4, h5, h6 {
   .school-types-grid { grid-template-columns: 1fr; }
   .sd-stats-row { grid-template-columns: repeat(3,1fr); }
 }
+/* ─── Formation informatique (Services) ─────────────────────── */
+.training-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+  border-radius: var(--radius-lg);
+  background: var(--gradient-card);
+  border: 1px solid var(--color-border);
+  color: var(--color-primary-light);
+}
+.training-visual svg { width: 112px; height: 112px; }
+.training-link-note { font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-5); }
+.training-link-note a { color: var(--color-primary-light); text-decoration: underline; }
+
+/* ─── Bandeau formation (Accueil) ───────────────────────────── */
+.training-band-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  padding: var(--space-8) var(--space-10);
+  background: var(--gradient-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+.training-band-inner h2 { font-size: var(--text-2xl); font-weight: 800; margin-bottom: var(--space-2); }
+.training-band-inner p { color: var(--color-text-muted); max-width: 60ch; line-height: 1.7; }
+@media (max-width: 900px) {
+  .project-card--featured { flex-direction: column; }
+  .project-card--featured .project-card-visual {
+    flex: none;
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .partner-inner { grid-template-columns: 1fr; padding: var(--space-6); gap: var(--space-8); }
+  .training-band-inner { flex-direction: column; align-items: flex-start; padding: var(--space-6); }
+}
+
+/* ─── Fondateur (À propos) ──────────────────────────────────── */
+.founder-section { background: var(--color-dark); }
+.founder-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: var(--space-12);
+  align-items: center;
+}
+.founder-photo {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  max-width: 380px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--gradient-card);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.founder-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.founder-initials {
+  font-family: var(--font-display);
+  font-size: var(--text-6xl);
+  font-weight: 800;
+  color: var(--color-primary-light);
+  letter-spacing: 0.04em;
+}
+.founder-name {
+  font-family: var(--font-display);
+  font-size: clamp(var(--text-3xl), 4vw, var(--text-4xl));
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: var(--space-2);
+}
+.founder-role { color: var(--color-primary-light); font-weight: 600; margin-bottom: var(--space-4); }
+.founder-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-5); }
+.founder-bio { color: var(--color-text-muted); line-height: 1.75; max-width: 62ch; margin-bottom: var(--space-4); }
+.founder-subtitle { font-size: var(--text-lg); font-weight: 700; margin: var(--space-6) 0 var(--space-3); }
+.founder-milestones { display: flex; flex-direction: column; gap: var(--space-3); margin-bottom: var(--space-8); }
+.founder-milestones li {
+  display: flex;
+  gap: var(--space-3);
+  align-items: baseline;
+  font-size: var(--text-sm);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+.founder-milestones li::before {
+  content: '';
+  flex-shrink: 0;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  transform: translateY(-2px);
+}
+.founder-milestones strong { color: var(--color-white); }
+
+/* Mobile (à placer avec vos autres @media) */
+@media (max-width: 900px) {
+  .founder-inner { grid-template-columns: 1fr; gap: var(--space-8); }
+  .founder-photo { max-width: 300px; }
+}
+
